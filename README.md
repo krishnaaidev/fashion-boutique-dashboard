@@ -126,3 +126,5 @@ This demonstrates **mastery of visual storytelling** – a core competency for m
 
 ---
 *Happy visualizing!*
+
+<img width="1423" height="799" alt="dashboard_preview" src="https://github.com/user-attachments/assets/98f159e7-2c5e-4c81-b71e-db1776936553" />
